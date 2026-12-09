@@ -1,0 +1,7 @@
+-r requirements.txt
+pandas>=2.2
+matplotlib>=3.8
+scikit-learn==1.8.0
+openpyxl>=3.1.5
+jupyterlab>=4
+ipykernel>=6

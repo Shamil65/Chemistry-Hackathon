@@ -6,7 +6,7 @@
 
 ```powershell
 python -m pip install -r requirements.txt
-python bitumen.py train "$env:USERPROFILE/Downloads/Битумы_оформленная_таблица.xlsx"
+python bitumen.py train data/lab.xlsx
 python bitumen.py predict --p25 72 --kish 47.7 --recipe "93% битум + 5% экстракт 3 + 2% ПЭВД"
 ```
 
