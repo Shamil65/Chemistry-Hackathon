@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.xlsx
+*.joblib
+/results/*
+!/results/models.json
